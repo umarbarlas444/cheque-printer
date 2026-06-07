@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Cheque Printer</title>
+        <link
+            rel="icon"
+            type="image/png"
+            href="data:image/png;base64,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"
+        />
+        <link rel="icon" href="favicon.ico" sizes="any" />
+        <link rel="icon" type="image/png" href="favicon.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+        <link rel="icon" type="image/png" sizes="64x64" href="favicon-64x64.png" />
+        <link rel="icon" type="image/png" sizes="512x512" href="favicon-512x512.png" />
+        <link rel="apple-touch-icon" sizes="512x512" href="favicon-512x512.png" />
+        <script src="https://cdn.tailwindcss.com"></script>
+        <style>
+            html,
+            body {
+                height: 100%;
+                overflow: hidden;
+            }
+
+            #preview-container {
+                flex-grow: 1;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+            }
+
+            /* The Cheque Wrapper */
+            .cheque {
+                background: white;
+                border: 1px dashed #999;
+                position: relative;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+                /* Dimensions dynamically set by JS */
+            }
+
+            .printable-field {
+                position: absolute;
+                cursor: move;
+                white-space: nowrap;
+                font-weight: bold;
+            }
+
+            #date .date-char {
+                display: inline-block;
+            }
+
+            .amount-words-line {
+                white-space: nowrap;
+            }
+
+            #wordsMeasure {
+                position: absolute;
+                visibility: hidden;
+                white-space: nowrap;
+                font-weight: bold;
+                pointer-events: none;
+            }
+
+            /* PRINT CONFIGURATION - Crucial for PDF accuracy */
+            @media print {
+                body {
+                    background: none;
+                    display: block;
+                }
+                #preview-container {
+                    padding: 0;
+                }
+                .cheque {
+                    border: none;
+                    box-shadow: none;
+                    paged-break-inside: avoid;
+                }
+
+                /* The JS will inject a dynamic @page size matching the cheque dimensions */
+            }
+        </style>
+    </head>
+    <body class="flex h-screen overflow-hidden bg-slate-100 antialiased">
+        <aside id="controls" class="flex h-screen max-h-screen w-80 shrink-0 flex-col overflow-hidden border-r border-slate-200 bg-white shadow-sm print:hidden">
+            <header class="shrink-0 border-b border-slate-100 px-5 py-4">
+                <h1 class="text-lg font-semibold text-slate-900">Cheque Printer</h1>
+                <p class="mt-0.5 text-sm text-slate-500">Align and fill your cheque</p>
+            </header>
+
+            <div class="min-h-0 flex-1 space-y-6 overflow-y-auto overscroll-y-contain px-5 py-5">
+                <!-- 1. Cheque Contents -->
+                <section>
+                    <h2 class="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-500">Cheque Contents</h2>
+                    <div class="space-y-4 rounded-lg border border-slate-200 bg-slate-50/50 p-4">
+                        <label class="block">
+                            <span class="text-sm font-medium text-slate-700">Date</span>
+                            <input
+                                type="date"
+                                id="dateIn"
+                                class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                            />
+                        </label>
+                        <label class="block">
+                            <span class="text-sm font-medium text-slate-700">Payee</span>
+                            <input
+                                type="text"
+                                id="payeeIn"
+                                value="John Doe"
+                                placeholder="Payee name"
+                                class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                            />
+                        </label>
+                        <label class="block">
+                            <span class="text-sm font-medium text-slate-700">Amount</span>
+                            <input
+                                type="number"
+                                id="amountIn"
+                                value="1500"
+                                min="0"
+                                step="0.01"
+                                placeholder="0.00"
+                                class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                            />
+                        </label>
+                    </div>
+                </section>
+
+                <!-- 2. Cheque Setup -->
+                <section>
+                    <h2 class="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-500">Cheque Setup</h2>
+                    <div class="space-y-4 rounded-lg border border-slate-200 bg-slate-50/50 p-4">
+                        <div class="">
+                            <label class="block">
+                                <span class="text-sm font-medium text-slate-700">Date character spacing (cm)</span>
+                                <input
+                                    type="number"
+                                    id="dateCharSpacingIn"
+                                    value="0.2"
+                                    min="0"
+                                    step="0.05"
+                                    class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                                />
+                                <p class="mt-1 text-xs text-slate-500">Space between every digit (DDMMYYYY)</p>
+                            </label>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="block">
+                                <span class="text-sm font-medium text-slate-700">Width (cm)</span>
+                                <input
+                                    type="number"
+                                    id="wIn"
+                                    value="18"
+                                    step="0.1"
+                                    class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                                />
+                            </label>
+                            <label class="block">
+                                <span class="text-sm font-medium text-slate-700">Height (cm)</span>
+                                <input
+                                    type="number"
+                                    id="hIn"
+                                    value="9"
+                                    step="0.1"
+                                    class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                                />
+                            </label>
+                        </div>
+                        <label class="block">
+                            <span class="text-sm font-medium text-slate-700">Font family</span>
+                            <select
+                                id="fontFamilyIn"
+                                class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                            >
+                                <option value='"Courier New", Courier, monospace'>Courier New</option>
+                                <option value="Arial, Helvetica, sans-serif">Arial</option>
+                                <option value='"Times New Roman", Times, serif'>Times New Roman</option>
+                                <option value="Georgia, serif">Georgia</option>
+                                <option value='"Lucida Console", Monaco, monospace'>Lucida Console</option>
+                                <option value='"Segoe UI", Tahoma, Geneva, sans-serif'>Segoe UI</option>
+                                <option value="Verdana, Geneva, sans-serif">Verdana</option>
+                            </select>
+                        </label>
+                        <label class="block">
+                            <span class="text-sm font-medium text-slate-700">Amount words line 1 width (cm)</span>
+                            <input
+                                type="number"
+                                id="wordsLineWidthIn"
+                                value="12"
+                                min="1"
+                                step="0.1"
+                                class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                            />
+                            <p class="mt-1 text-xs text-slate-500">Overflow wraps to line 2</p>
+                        </label>
+                    </div>
+                </section>
+
+                <!-- 3. Field Position -->
+                <section>
+                    <h2 class="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-500">Field Position</h2>
+                    <div class="space-y-4 rounded-lg border border-slate-200 bg-slate-50/50 p-4">
+                        <label class="block">
+                            <span class="text-sm font-medium text-slate-700">Field</span>
+                            <select
+                                id="fieldSel"
+                                class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                            >
+                                <option value="date">Date</option>
+                                <option value="payee">Payee Name</option>
+                                <option value="words">Amount (Words) Line 1</option>
+                                <option value="words2">Amount (Words) Line 2</option>
+                                <option value="figs">Amount (Figures)</option>
+                            </select>
+                        </label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="block">
+                                <span class="text-sm font-medium text-slate-700">X — left (cm)</span>
+                                <input
+                                    type="number"
+                                    id="xIn"
+                                    value="2"
+                                    step="0.1"
+                                    class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                                />
+                            </label>
+                            <label class="block">
+                                <span class="text-sm font-medium text-slate-700">Y — top (cm)</span>
+                                <input
+                                    type="number"
+                                    id="yIn"
+                                    value="2"
+                                    step="0.1"
+                                    class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                                />
+                            </label>
+                        </div>
+                        <label class="block">
+                            <span class="text-sm font-medium text-slate-700">Font size (pt)</span>
+                            <input
+                                type="number"
+                                id="fontSizeIn"
+                                value="12"
+                                min="6"
+                                max="72"
+                                step="0.5"
+                                class="mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                            />
+                        </label>
+                    </div>
+                </section>
+            </div>
+
+            <footer class="shrink-0 space-y-3 border-t border-slate-100 p-5">
+                <div class="grid grid-cols-2 gap-2">
+                    <button
+                        type="button"
+                        id="exportSettingsBtn"
+                        class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                    >
+                        Export JSON
+                    </button>
+                    <button
+                        type="button"
+                        id="importSettingsBtn"
+                        class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                    >
+                        Import JSON
+                    </button>
+                </div>
+                <input type="file" id="importFileIn" accept=".json,application/json" class="hidden" />
+                <p id="importStatus" class="hidden text-center text-xs text-slate-500"></p>
+                <button
+                    type="button"
+                    onclick="window.print()"
+                    class="w-full rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                >
+                    Print / Save to PDF
+                </button>
+            </footer>
+        </aside>
+
+        <main id="preview-container" class="min-h-0 min-w-0 flex-1 overflow-auto">
+            <div id="chequeCanvas" class="cheque">
+                <div id="date" class="printable-field"></div>
+                <div id="payee" class="printable-field">John Doe</div>
+                <div id="words" class="printable-field amount-words-line"></div>
+                <div id="words2" class="printable-field amount-words-line"></div>
+                <span id="wordsMeasure"></span>
+                <div id="figs" class="printable-field">***1,500.00</div>
+            </div>
+        </main>
+
+        <script>
+            // State management for positions (in cm)
+            const state = {
+                width: 18,
+                height: 9,
+                fontFamily: '"Courier New", Courier, monospace',
+                fields: {
+                    date: { x: 14.5, y: 1.0, fontSize: 12 },
+                    payee: { x: 2.5, y: 2.8, fontSize: 12 },
+                    words: { x: 2.5, y: 4.2, fontSize: 11 },
+                    words2: { x: 2.5, y: 4.8, fontSize: 11 },
+                    figs: { x: 14.5, y: 4.2, fontSize: 12 },
+                },
+                dateCharSpacing: 0.2,
+                wordsLineWidth: 12,
+            };
+
+            const chequeCanvas = document.getElementById("chequeCanvas");
+            const fieldSel = document.getElementById("fieldSel");
+            const xIn = document.getElementById("xIn");
+            const yIn = document.getElementById("yIn");
+            const dateIn = document.getElementById("dateIn");
+            const payeeIn = document.getElementById("payeeIn");
+            const amountIn = document.getElementById("amountIn");
+            const dateCharSpacingIn = document.getElementById("dateCharSpacingIn");
+            const wordsLineWidthIn = document.getElementById("wordsLineWidthIn");
+            const fontFamilyIn = document.getElementById("fontFamilyIn");
+            const fontSizeIn = document.getElementById("fontSizeIn");
+            const wordsMeasure = document.getElementById("wordsMeasure");
+            const PX_PER_CM = 96 / 2.54;
+            const printableFieldIds = ["date", "payee", "words", "words2", "figs"];
+            const SETTINGS_VERSION = 1;
+            const fieldKeys = Object.keys(state.fields);
+            const wIn = document.getElementById("wIn");
+            const hIn = document.getElementById("hIn");
+            const exportSettingsBtn = document.getElementById("exportSettingsBtn");
+            const importSettingsBtn = document.getElementById("importSettingsBtn");
+            const importFileIn = document.getElementById("importFileIn");
+            const importStatus = document.getElementById("importStatus");
+
+            const ones = [
+                "", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+                "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen",
+                "seventeen", "eighteen", "nineteen",
+            ];
+            const tens = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
+
+            function titleCase(str) {
+                return str.replace(/\b\w+/g, (w) => w.charAt(0).toUpperCase() + w.slice(1));
+            }
+
+            function convertLessThanThousand(n) {
+                if (n === 0) return "";
+                if (n < 20) return ones[n];
+                if (n < 100) {
+                    const t = tens[Math.floor(n / 10)];
+                    const o = n % 10 ? " " + ones[n % 10] : "";
+                    return t + o;
+                }
+                const h = ones[Math.floor(n / 100)] + " hundred";
+                const rest = n % 100 ? " " + convertLessThanThousand(n % 100) : "";
+                return h + rest;
+            }
+
+            function numberToWords(n) {
+                if (n === 0) return "zero";
+                const scales = [
+                    { value: 1_000_000_000, name: "billion" },
+                    { value: 1_000_000, name: "million" },
+                    { value: 1_000, name: "thousand" },
+                ];
+                let words = "";
+                let remaining = n;
+                for (const { value, name } of scales) {
+                    if (remaining >= value) {
+                        const count = Math.floor(remaining / value);
+                        remaining %= value;
+                        words += convertLessThanThousand(count) + " " + name;
+                        if (remaining > 0) words += " ";
+                    }
+                }
+                if (remaining > 0) {
+                    words += convertLessThanThousand(remaining);
+                }
+                return words.trim();
+            }
+
+            function amountToWords(amount) {
+                const pounds = Math.floor(amount);
+                const pence = Math.round((amount - pounds) * 100);
+                let words = titleCase(numberToWords(pounds));
+                if (pence > 0) {
+                    words += (words ? " And " : "") + String(pence).padStart(2, "0") + "/100";
+                }
+                return (words || "Zero") + " Only";
+            }
+
+            function formatAmountFigures(amount) {
+                return (
+                    "***" +
+                    amount.toLocaleString("en-GB", {
+                        minimumFractionDigits: 2,
+                        maximumFractionDigits: 2,
+                    })
+                );
+            }
+
+            function renderDateField(isoDate) {
+                const dateEl = document.getElementById("date");
+                if (!isoDate) {
+                    dateEl.innerHTML = "";
+                    return;
+                }
+                const [y, m, d] = isoDate.split("-");
+                const digits = (d.padStart(2, "0") + m.padStart(2, "0") + y).split("");
+                const spacing = state.dateCharSpacing;
+                dateEl.innerHTML = digits
+                    .map(
+                        (ch, i) =>
+                            `<span class="date-char" style="margin-left:${i === 0 ? 0 : spacing}cm">${ch}</span>`,
+                    )
+                    .join("");
+            }
+
+            function syncWordsMeasureStyle() {
+                wordsMeasure.style.fontFamily = state.fontFamily;
+                wordsMeasure.style.fontSize = state.fields.words.fontSize + "pt";
+                wordsMeasure.style.fontWeight = "bold";
+            }
+
+            function measureTextWidthCm(text) {
+                syncWordsMeasureStyle();
+                wordsMeasure.textContent = text;
+                return wordsMeasure.getBoundingClientRect().width / PX_PER_CM;
+            }
+
+            function applyTypography() {
+                printableFieldIds.forEach((id) => {
+                    const el = document.getElementById(id);
+                    if (!el || !state.fields[id]) return;
+                    el.style.fontFamily = state.fontFamily;
+                    el.style.fontSize = state.fields[id].fontSize + "pt";
+                    el.style.fontWeight = "bold";
+                });
+                syncWordsMeasureStyle();
+            }
+
+            function splitByCharacters(word, maxWidthCm) {
+                let line1 = "";
+                for (let i = 0; i < word.length; i++) {
+                    const candidate = line1 + word[i];
+                    if (i > 0 && measureTextWidthCm(candidate) > maxWidthCm) {
+                        return { line1, line2: word.slice(i) };
+                    }
+                    line1 = candidate;
+                }
+                return { line1, line2: "" };
+            }
+
+            function splitAmountWords(text, maxWidthCm) {
+                const parts = text.split(/\s+/).filter(Boolean);
+                if (parts.length === 0) return { line1: "", line2: "" };
+
+                if (measureTextWidthCm(parts[0]) > maxWidthCm) {
+                    const { line1, line2: wordRemainder } = splitByCharacters(parts[0], maxWidthCm);
+                    const rest = parts.slice(1).join(" ");
+                    const line2 = [wordRemainder, rest].filter(Boolean).join(" ");
+                    return { line1, line2 };
+                }
+
+                let line1 = parts[0];
+                let splitAt = parts.length;
+
+                for (let i = 1; i < parts.length; i++) {
+                    const candidate = line1 + " " + parts[i];
+                    if (measureTextWidthCm(candidate) > maxWidthCm) {
+                        splitAt = i;
+                        break;
+                    }
+                    line1 = candidate;
+                }
+
+                const line2 = parts.slice(splitAt).join(" ");
+                return { line1, line2 };
+            }
+
+            function renderAmountWords(amount) {
+                const text = amountToWords(amount);
+                const { line1, line2 } = splitAmountWords(text, state.wordsLineWidth);
+                const wordsEl = document.getElementById("words");
+                const words2El = document.getElementById("words2");
+                wordsEl.textContent = line1;
+                words2El.textContent = line2;
+                words2El.style.display = line2 ? "block" : "none";
+            }
+
+            function updateChequeContent() {
+                renderDateField(dateIn.value);
+                document.getElementById("payee").textContent = payeeIn.value;
+                const amount = parseFloat(amountIn.value) || 0;
+                renderAmountWords(amount);
+                document.getElementById("figs").textContent = formatAmountFigures(amount);
+            }
+
+            function getSettingsSnapshot() {
+                return {
+                    version: SETTINGS_VERSION,
+                    exportedAt: new Date().toISOString(),
+                    layout: {
+                        width: Number(state.width),
+                        height: Number(state.height),
+                        fontFamily: state.fontFamily,
+                        dateCharSpacing: state.dateCharSpacing,
+                        wordsLineWidth: state.wordsLineWidth,
+                        fields: JSON.parse(JSON.stringify(state.fields)),
+                    },
+                    content: {
+                        date: dateIn.value,
+                        payee: payeeIn.value,
+                        amount: parseFloat(amountIn.value) || 0,
+                    },
+                };
+            }
+
+            function syncInputsFromState() {
+                wIn.value = state.width;
+                hIn.value = state.height;
+                fontFamilyIn.value = state.fontFamily;
+                dateCharSpacingIn.value = state.dateCharSpacing;
+                wordsLineWidthIn.value = state.wordsLineWidth;
+                loadFieldInputs();
+            }
+
+            function applyFieldFromImport(fieldData) {
+                if (!fieldData || typeof fieldData !== "object") return;
+                return {
+                    x: Number(fieldData.x) || 0,
+                    y: Number(fieldData.y) || 0,
+                    fontSize: Number(fieldData.fontSize) || 12,
+                };
+            }
+
+            function applySettings(data) {
+                const root = data.layout ? data : { layout: data, content: data.content };
+                const layout = root.layout || {};
+                const content = root.content || {};
+
+                if (layout.width != null) state.width = Number(layout.width);
+                if (layout.height != null) state.height = Number(layout.height);
+                if (layout.fontFamily) state.fontFamily = layout.fontFamily;
+                if (layout.dateCharSpacing != null) state.dateCharSpacing = Number(layout.dateCharSpacing);
+                if (layout.wordsLineWidth != null) state.wordsLineWidth = Number(layout.wordsLineWidth);
+
+                if (layout.fields && typeof layout.fields === "object") {
+                    fieldKeys.forEach((key) => {
+                        if (layout.fields[key]) {
+                            state.fields[key] = applyFieldFromImport(layout.fields[key]);
+                        }
+                    });
+                }
+
+                if (content.date != null) dateIn.value = content.date;
+                if (content.payee != null) payeeIn.value = content.payee;
+                if (content.amount != null) amountIn.value = content.amount;
+
+                syncInputsFromState();
+                updateChequeContent();
+                updateDOM();
+            }
+
+            function exportSettings() {
+                const snapshot = getSettingsSnapshot();
+                const blob = new Blob([JSON.stringify(snapshot, null, 2)], { type: "application/json" });
+                const url = URL.createObjectURL(blob);
+                const stamp = new Date().toISOString().slice(0, 10);
+                const link = document.createElement("a");
+                link.href = url;
+                link.download = `cheque-settings-${stamp}.json`;
+                link.click();
+                URL.revokeObjectURL(url);
+                showImportStatus("Settings exported.", "success");
+            }
+
+            function showImportStatus(message, type) {
+                importStatus.textContent = message;
+                importStatus.className =
+                    "text-center text-xs " + (type === "error" ? "text-red-600" : "text-emerald-600");
+                importStatus.classList.remove("hidden");
+                clearTimeout(showImportStatus._timer);
+                showImportStatus._timer = setTimeout(() => importStatus.classList.add("hidden"), 4000);
+            }
+
+            function importSettingsFile(file) {
+                const reader = new FileReader();
+                reader.onload = () => {
+                    try {
+                        const data = JSON.parse(reader.result);
+                        if (!data || (typeof data !== "object")) throw new Error("Invalid file");
+                        applySettings(data);
+                        showImportStatus("Settings imported successfully.", "success");
+                    } catch (err) {
+                        showImportStatus("Could not import: invalid JSON file.", "error");
+                    }
+                };
+                reader.onerror = () => showImportStatus("Could not read the file.", "error");
+                reader.readAsText(file);
+            }
+
+            function updateDOM() {
+                // Update Canvas size
+                chequeCanvas.style.width = state.width + "cm";
+                chequeCanvas.style.height = state.height + "cm";
+
+                applyTypography();
+
+                // Update fields positions
+                for (let key in state.fields) {
+                    const el = document.getElementById(key);
+                    if (!el) continue;
+                    el.style.left = state.fields[key].x + "cm";
+                    el.style.top = state.fields[key].y + "cm";
+                }
+
+                // Dynamically inject @page print sizes
+                let styleTag = document.getElementById("dynamic-print-css");
+                if (!styleTag) {
+                    styleTag = document.createElement("style");
+                    styleTag.id = "dynamic-print-css";
+                    document.head.appendChild(styleTag);
+                }
+                styleTag.innerHTML = `@media print { @page { size: ${state.width}cm ${state.height}cm; margin: 0; } }`;
+            }
+
+            // Handle Input Changes
+            document.getElementById("wIn").addEventListener("input", (e) => {
+                state.width = e.target.value;
+                updateDOM();
+            });
+            document.getElementById("hIn").addEventListener("input", (e) => {
+                state.height = e.target.value;
+                updateDOM();
+            });
+
+            function loadFieldInputs() {
+                const field = fieldSel.value;
+                xIn.value = state.fields[field].x;
+                yIn.value = state.fields[field].y;
+                fontSizeIn.value = state.fields[field].fontSize;
+            }
+
+            function onFieldFontSizeChange() {
+                const field = fieldSel.value;
+                state.fields[field].fontSize = parseFloat(fontSizeIn.value) || 12;
+                applyTypography();
+                if (field === "words" || field === "words2") {
+                    const amount = parseFloat(amountIn.value) || 0;
+                    renderAmountWords(amount);
+                }
+            }
+
+            fieldSel.addEventListener("change", loadFieldInputs);
+            xIn.addEventListener("input", (e) => {
+                state.fields[fieldSel.value].x = parseFloat(e.target.value) || 0;
+                updateDOM();
+            });
+            yIn.addEventListener("input", (e) => {
+                state.fields[fieldSel.value].y = parseFloat(e.target.value) || 0;
+                updateDOM();
+            });
+            fontSizeIn.addEventListener("input", onFieldFontSizeChange);
+            fontFamilyIn.addEventListener("change", (e) => {
+                state.fontFamily = e.target.value;
+                applyTypography();
+                updateChequeContent();
+            });
+
+            dateIn.addEventListener("input", updateChequeContent);
+            payeeIn.addEventListener("input", updateChequeContent);
+            amountIn.addEventListener("input", updateChequeContent);
+            dateCharSpacingIn.addEventListener("input", (e) => {
+                state.dateCharSpacing = parseFloat(e.target.value) || 0;
+                updateChequeContent();
+            });
+            wordsLineWidthIn.addEventListener("input", (e) => {
+                state.wordsLineWidth = parseFloat(e.target.value) || 1;
+                updateChequeContent();
+            });
+
+            exportSettingsBtn.addEventListener("click", exportSettings);
+            importSettingsBtn.addEventListener("click", () => importFileIn.click());
+            importFileIn.addEventListener("change", (e) => {
+                const file = e.target.files[0];
+                if (file) importSettingsFile(file);
+                e.target.value = "";
+            });
+
+            // Initial load
+            fontFamilyIn.value = state.fontFamily;
+            const today = new Date();
+            dateIn.value = today.toISOString().slice(0, 10);
+            loadFieldInputs();
+            applyTypography();
+            updateChequeContent();
+            updateDOM();
+        </script>
+    </body>
+</html>
